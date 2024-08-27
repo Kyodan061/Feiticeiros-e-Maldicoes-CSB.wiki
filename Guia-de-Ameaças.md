@@ -1,4 +1,4 @@
-# A ficha de Ameaça
+# Ficha de Ameaça
 
 Ao importar todos os templates do módulo, você terá a opção de criar três tipos de ficha: Ameaça, Invocações e Jogador/NPC. Esse é um guia detalhado de como criar ameaças usando o módulo, explicando todas opções disponíveis para esse tipo de ficha. Recomendo usar o [Sistema Onigiri](https://docs.google.com/spreadsheets/d/1-v7irLSemf6bmI6y5uCinO8pYZuHQfIFcyrRW4dWwis/edit) para gerar os atributos de sua ameaça antes de transferi-la diretamente para o Foundry.
 
@@ -9,7 +9,7 @@ Ao criar um novo ator, escolha a opção "F&M_Ameaças" como template e atualize
 
 Campos com uma borda branca podem ser preenchidos com texto, outros apenas por números e alguns são campos de escolha. Cada página possui campos diferentes que podem ser preenchidos ou selecionados, explicados abaixo.
 ### Página Fixa
-Página que contém as informações básicas de toda a ficha, ficando sempre a mostra não importa a aba que está selecionada. Alguns campos são apesas de referência e puxados de outra aba.
+Página que contém as informações básicas de toda a ficha, ficando sempre a mostra não importa a aba que está selecionada. Alguns campos são apenas de referência e puxados de outra aba.
 
 ![Pasted image 20240823215250](https://github.com/user-attachments/assets/68ec8930-203c-4d75-80cd-1b9ec3d4f743)
 
