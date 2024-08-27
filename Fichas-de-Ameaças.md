@@ -1,4 +1,4 @@
-# Guia de criação de Ameaças
+# A ficha de Ameaça
 
 Ao importar todos os templates do módulo, você terá a opção de criar três tipos de ficha: Ameaça, Invocações e Jogador/NPC. Esse é um guia detalhado de como criar ameaças usando o módulo, explicando todas opções disponíveis para esse tipo de ficha. Recomendo usar o [Sistema Onigiri](https://docs.google.com/spreadsheets/d/1-v7irLSemf6bmI6y5uCinO8pYZuHQfIFcyrRW4dWwis/edit) para gerar os atributos de sua ameaça antes de transferi-la diretamente para o Foundry.
 
@@ -91,8 +91,8 @@ Sendo bem mais simples que as anteriores, ambas consistem apenas em uma descriç
 ![Pasted image 20240824135326](https://github.com/user-attachments/assets/2acb1bbe-8ccf-4ff9-858a-a72d7311a875)
 
 
-
-
+## Criando uma Ameaça 
+Esta parte ainda está em construção.
 
 
 
