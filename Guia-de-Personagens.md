@@ -100,7 +100,7 @@ Uma das páginas mais extensas dessa ficha e a que deu mais trabalho de criar. E
 ![Pasted image 20240829001538](https://github.com/user-attachments/assets/61761342-cca4-455c-bfa2-c6170ff215ec)
 
 #### Técnicas Comuns
-![Pasted image 20240829001817](https://github.com/user-attachments/assets/8557a6c0-9d10-44ca-85f0-329406f75940)
+![image](https://github.com/user-attachments/assets/19da0a26-b85d-43ae-bbb9-e269e77b99a4)
 
 São o tipo mais comum de técnica que abrange tanto técnicas de dano bruto quanto de cura. Elas são a base para técnicas de feiticeiros cuja especialidade é causar a maior quantidade de dano possível ou recuperar a vida de seus aliados. Ela também abrange técnicas em área destas duas categorias, sendo bem versátil
 - **Nível:** O Nível da habilidade, seguindo os níveis especificados no livro e indo de técnicas nível 0 até técnicas de nível máximo. 
@@ -110,7 +110,11 @@ São o tipo mais comum de técnica que abrange tanto técnicas de dano bruto qua
 - **Resistência:** Teste de resistência associado a habilidade, caso ela possua um.
 - **Conjuração:** Tempo de conjuração da habilidade, podendo ser uma ação comum até variável.
 - **Alcance:** Alcance da habilidade, podendo ser de toque até o máximo encontrado na tabela de criação de habilidades.
+- **Área:** Área afetada pela habilidade, variando entre um cone a uma área esférica.
 - **Alvo:** O alvo que será afetado pela habilidade. O padrão é uma criatura.
+- **Alcance:** Alcance da habilidade, podendo ser de toque até o máximo encontrado na tabela de criação de habilidades.
+- **Duração:** Tempo que leva para a habilidade ser conjurada.
+- **Tempo de Concentração** Tempo de concentração necessário para a habilidade fazer efeito.
 - **Dano/Cura:** Os dados de dano ou cura que da habilidade. 
 - **Descrição:** Uma descrição básica de como a habilidade funciona
 
@@ -126,7 +130,7 @@ São técnicas que não envolvem rolagem de dados, focando mais em fortalecer a 
 - **Conjuração:** Tempo de conjuração da habilidade, podendo ser uma ação comum até variável.
 - **Alcance:** Alcance da habilidade, podendo ser de toque até o máximo encontrado na tabela de criação de habilidades.
 - **Alvo:** O alvo que será afetado pela habilidade. O padrão é uma criatura.
-- **Duração:** O tempo que a habilidade permanecer ativa para fornecer o bônus., podendo ser imediata até sustentada.
+- **Duração:** O tempo que a habilidade permanecer ativa para fornecer o bônus, podendo ser imediata até sustentada.
 - **Descrição:** Uma descrição básica de como a habilidade funciona
 
 
