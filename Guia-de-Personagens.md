@@ -11,17 +11,17 @@ Após atualizada, essa deve ser a nova aparência da ficha de ator:
 Campos com uma borda branca podem ser preenchidos com texto, outros apenas por números e alguns são campos de escolha. Cada página possui campos diferentes que podem ser preenchidos ou selecionados, explicados abaixo.
 
 ### Página Fixa
-![Pasted image 20240827232934](https://github.com/user-attachments/assets/579f9f1e-c760-4ef7-b2c2-795c340179e5)
+![image](https://github.com/user-attachments/assets/1646b2b5-73e3-4a60-8059-35a23dfc407f)
 
 Página que contém as informações básicas de toda a ficha, ficando sempre a mostra não importa a aba que está selecionada. Alguns campos são apenas de referência e puxados de outra aba.
-- **Jogador:** O nome/nick do jogador que controla o personagem, apenas para identificação.
+- **Nível de Personagem:** O nível total da ficha, calculado automaticamente baseado na soma de todas as especializações que o personagem possui.
 - **Técnica:** A técnica do personagem, seja ela Amaldiçoada, Marcial ou de Estilo. O nome escrito aqui é refletido na pagina de Técnicas, explicada mais a frente.
-- **Maestria:** O bônus de maestria do personagem, que é calculado automaticamente baseado no nível do personagem.
-- **Nível de Personagem:** O nível total da ficha, calculado automaticamente baseado na soma de todas as especializações que o personagem possui. 
-- **Grau:** O Grau ao qual o personagem pertence.
 - **Origem:** A origem do personagem. Possui todas as origens oficiais tanto do livro do jogador quando do grimório.
-- **Especializações:** A classe do personagem. Escolha a especialização e preencha o campo ao lado para indicar o nível que o personagem possui nela, sendo o máximo 20. Apenas preencha a segunda se o personagem possuir multiclasse, com os campos de níveis sendo interligados. 
+- **Especializações:** A classe do personagem. Escolha a especialização e preencha o campo ao lado para indicar o nível que o personagem possui em cada uma, sendo o máximo 20. Apenas preencha a segunda se o personagem possuir multiclasse. 
   - **OBS:** Caso o personagem possua a origem ou especialização **Restringido**, ele não pode escolher uma segunda especialização.
+- **Campanha:** A Campanha atual onde o personagem foi criado.
+- **Origem:** A origem do personagem. Possui todas as origens oficiais tanto do livro do jogador quando do grimório.
+- **Grau:** O Grau de feiticeiro do personagem.
 
 ### Página Principal
 ![Pasted image 20240828011600](https://github.com/user-attachments/assets/2da30a1f-4560-4451-a338-c5fa908481e6)
