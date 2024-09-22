@@ -1,10 +1,11 @@
 A ficha de personagem é a mais customizável entre as três presentes e provavelmente, a que será mais usada durante uma campanha. Essa ficha é a que será usada pelos jogadores e por todos os NPCs importantes criados pelo mestre. Abaixo há uma breve explicação de toda as guias e campos encontrados nesse template. 
 
 ## Criando uma ficha de personagem
-Ao criar um novo ator, escolha a opção "F&M_Personagens" como template e clique no botão ao lado para atualizar a ficha a ficha clicando no botão ao lado do seletor. 
+Ao criar um novo ator, escolha a opção "F&M_Personagens" como base de criação para a ficha e atualize a ficha clicando no botão ao lado do seletor. 
+
 ![Pasted image 20240827230125](https://github.com/user-attachments/assets/dcaa8506-a146-44da-ac02-c7cf5b8dcd85)
 
-Após atualizada, a ficha deverá assumir esta aparência:
+Após atualizada, essa deve ser a nova aparência da ficha de ator:
 ![Pasted image 20240828011600](https://github.com/user-attachments/assets/f737a8e4-7d33-42f6-bd6a-20c2328cd8c9)
 
 Campos com uma borda branca podem ser preenchidos com texto, outros apenas por números e alguns são campos de escolha. Cada página possui campos diferentes que podem ser preenchidos ou selecionados, explicados abaixo.
