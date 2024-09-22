@@ -89,7 +89,7 @@ A página de aptidões é similar as outras duas, adicionando apenas a aba de N�
 ![Pasted image 20240828190920](https://github.com/user-attachments/assets/2e70a1cb-9b83-48da-83c9-1d9ad7eff0c3)
 
 ### Técnicas
-![Pasted image 20240828191153](https://github.com/user-attachments/assets/691157a2-0f81-486e-bdc4-5cae8851dc21)
+![image](https://github.com/user-attachments/assets/a3d0fa29-c526-4c21-88a0-a677e1a0e8ee)
 
 Uma das páginas mais extensas dessa ficha e a que deu mais trabalho de criar. Essa página possui tudo relacionado à técnica que o personagem possui, seja ela uma técnica amaldiçoada, técnica marcial ou técnica de estilo. Essa página se altera de acordo com a origem selecionada. A página acima é o padrão para personagens que possuem técnicas inatas ou herdadas.
 
