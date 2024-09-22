@@ -118,14 +118,14 @@ Por último a página de técnicas marciais, sendo exclusiva para os Restringido
 Página onde fica todos os equipamentos que o personagem possui atualmente, dividido em diferentes categorias. Sempre que um jogador decidir amaldiçoar sua proteção ou arma apenas altere o template utilizado (arma para arma amaldiçoada e proteção para proteção amaldiçoada). Ela também possui um sistema de peso e itens por custo, que mostram quanto de carga um personagem pode carregar e quantos itens de cada custo ele pode possuir no inventário.
 
 ### Informações Pessoais
-![Pasted image 20240829171744](https://github.com/user-attachments/assets/76787686-c2cc-4c8b-9e7d-9a5fb55bfeb3)
+![image](https://github.com/user-attachments/assets/a311e911-3a1a-4f4e-be14-21f523a4add5)
 
 Página onde os personagens podem descrever a aparência e outras coisas pertinentes ao seu personagem, além de indicar em quais ofícios eles possuem maestria. 
 
 #### Votos
 ![Pasted image 20240829171942](https://github.com/user-attachments/assets/a5b6ab84-653c-4d9d-81a7-9ea3fb8f449d)
 
-Bem auto explicativa. É o local onde o jogador pode descrever quais votos ativos o personagem possui, servindo como um local para manter registro.
+Bem auto explicativa. É o local onde o jogador pode descrever quais votos ativos o personagem possui, servindo como um local para manter registro. Restringidos não conseguem ver esta aba.
 
 #### Treinamentos
 ![Pasted image 20240829172118](https://github.com/user-attachments/assets/696c775c-d9e4-454a-aebc-d36bf187c5d0)
