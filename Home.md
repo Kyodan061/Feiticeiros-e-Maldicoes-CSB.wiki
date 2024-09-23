@@ -10,10 +10,10 @@ Fichas de ameaças e invocações possuem automatização baseadas na matemátic
 * Templates básicos para a criação de Técnicas Amaldiçoadas, Marciais e de Estilo
 * Todas as Aptidões Amaldiçoadas, Habilidades de Especialização e Talentos
 * Todas as Ameaças da obra encontradas no Grimório de Maldições 
+* Todas as Técnicas encontradas na Enciclopédia Amaldiçoada
 
 ## Conteúdo Futuro
 * Aventuras e Missões prontas feitas pela comunidade
-* Técnicas encontradas na Enciclopédia Amaldiçoada
 * Técnicas originais feitas pela comunidade
 * Ameaças Originais do Grimório das Maldições
 * Ameaças Originais feitas pela comunidade
