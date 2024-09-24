@@ -55,7 +55,7 @@ Caso você seja um Restringido:
 
 Caso não tenha notado, a ficha de restringido não possui a aba **Aptidões**, uma vez que eles não recebem nenhuma, diferente das outras origens.
 
-### Especialização
+#### Especialização
 ![Pasted image 20240828164900](https://github.com/user-attachments/assets/793b4958-64a6-4325-b142-0f023b2858d4)
 
 Contem as especializações do personagem, divididas entre Habilidades Base, que eles ganham em níveis seletos e Por Nível, que eles ganham todo nível após o primeiro. 
@@ -76,19 +76,19 @@ e clicando no ícone, você consegue visualizar e editar as informações da hab
 
 ![Pasted image 20240828171724](https://github.com/user-attachments/assets/7372ce9b-1c65-429c-8cc5-b69c1d2f6c96)
 
-### Talentos
+#### Talentos
 ![Pasted image 20240828175023](https://github.com/user-attachments/assets/6002702a-6315-46a7-a9c0-0a99d041ecdb)
 
 Similar a página de especialização, a pagina de talentos possui duas abas: Talentos Gerais, que qualquer personagem pode ter e Talentos de Origem, que são exclusivos para cada origem. Cada talento deve ser editado para indicar em qual nível foi aprendido. 
 
-### Aptidões
+#### Aptidões
 ![Pasted image 20240828175811](https://github.com/user-attachments/assets/a866c332-19fc-414f-8a59-5f0d14e13878)
 
 A página de aptidões é similar as outras duas, adicionando apenas a aba de Níveis de Aptidão, ao qual refletem a habilidade e refino do personagem em uma área do jujutsu. A imagem acima mostra a página de aptidões de origens do livro do jogador e a de baixo, a da origem de maldições, encontrada no grimório.
 
 ![Pasted image 20240828190920](https://github.com/user-attachments/assets/2e70a1cb-9b83-48da-83c9-1d9ad7eff0c3)
 
-### Técnicas
+#### Técnicas
 ![image](https://github.com/user-attachments/assets/a3d0fa29-c526-4c21-88a0-a677e1a0e8ee)
 
 Uma das páginas mais extensas dessa ficha e a que deu mais trabalho de criar. Essa página possui tudo relacionado à técnica que o personagem possui, seja ela uma técnica amaldiçoada, técnica marcial ou técnica de estilo. Essa página se altera de acordo com a origem selecionada. A página acima é o padrão para personagens que possuem técnicas inatas ou herdadas.
@@ -102,12 +102,12 @@ Uma das páginas mais extensas dessa ficha e a que deu mais trabalho de criar. E
 - **Expansão de Domínio, Tipo de Expansão e Efeitos:** Área destinada para as expansões de domínio, onde os personagens podem escrever o nome, o tipo de expansão, que vai de incompleta a sem barreiras, descrição visual e efeitos que ela possui.
 - **Habilidades:** As habilidades amaldiçoadas pertencentes à sua técnica. Para editá-las, adicione uma das bases de habilidades encontradas na pasta de Técnicas, que podem ser de um dos quatro tipos: Ofensivas, Curativas, Auxiliares e Passivas. Elas serão mais aprofundadas no guia de itens.
 
-### Técnicas de Estilo
+#### Técnicas de Estilo
 ![Pasted image 20240829162952](https://github.com/user-attachments/assets/e64180d1-d9d7-4410-bb42-2dd85253375b)
 
 Sendo mais simples do que as amaldiçoadas, a página de estilos é exclusiva da origem Sem Técnica. Ela possui uma breve explicação do estilo das sombras e um campo para descrever o funcionamento de seu estilo próprio, que podem possuir efeitos diversificados de acordo com a criatividade do jogador.
 
-### Técnicas Marciais
+#### Técnicas Marciais
 ![Pasted image 20240829162654](https://github.com/user-attachments/assets/78b8a1e6-1ff8-4b2e-a88b-b8f008081581)
 
 Por último a página de técnicas marciais, sendo exclusiva para os Restringidos. Por não possuírem energia amaldiçoada, restringidos criam estilos baseados em artes marciais, com suas técnicas sendo mais focadas em força bruta e manobras de combate.
