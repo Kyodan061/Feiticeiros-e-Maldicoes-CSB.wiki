@@ -51,7 +51,8 @@ A página principal onde ficam todas as ações e poderes de uma ameaça e onde 
 Ameaças e Invocações possuem seu próprio compendium com ações e características. Em versões anteriores da ficha, ações eram criadas de forma simplista mas que pecava bastante no quesito customização. A versão nova muda esse fator, trazendo dois tipos de ações para ameaças:
 
 #### Ataques
-![image](https://github.com/user-attachments/assets/af9107a8-5ebf-4761-b6ad-93429a0c1c00)
+![image](https://github.com/user-attachments/assets/547fe133-b58c-4097-b300-09639a1ef2f1)
+
 Ataques de ameaças agora são completamente customizáveis. Dentro do item de ataque existem campos onde você como mestre pode alterar para customizar e diferenciar ainda mais os ataques de cada ameaça.
 
 - **Categoria de Ataque**: Toda ameaça possui um ou mais tipos de ataque diferentes. A categoria do ataque especifica se o ataque em questão é Corpo a Corpo ou a Distância.
