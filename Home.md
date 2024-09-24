@@ -13,12 +13,12 @@ Fichas de ameaças e invocações possuem automatização baseadas na matemátic
 * Todas as Técnicas encontradas na Enciclopédia Amaldiçoada
 
 ## Conteúdo Futuro
-* Aventuras e Missões prontas feitas pela comunidade
-* Técnicas originais feitas pela comunidade
+* Aventuras e Missões prontas
+* Técnicas originais
 * Ameaças Originais do Grimório das Maldições
-* Ameaças Originais feitas pela comunidade
+* Ameaças Originais
 
-Todo o conteúdo da comunidade será creditado ao seu devido criador.
+Todo o conteúdo da comunidade será creditado aos seus devidos criadores.
 
 
 
