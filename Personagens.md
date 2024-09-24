@@ -15,6 +15,7 @@ Campos com uma borda branca podem ser preenchidos com texto, outros apenas por n
 
 Contém as informações básicas de toda a ficha, ficando sempre a mostra não importa a aba que está selecionada. Alguns campos são apenas de referência e puxados de outra aba.
 - **Nível de Personagem:** O nível total da ficha, calculado automaticamente baseado na soma de todas as especializações que o personagem possui.
+- **Maestria:** O bônus de maestria do personagem, que é calculado automaticamente baseado no nível do personagem.
 - **Técnica:** A técnica do personagem, seja ela Amaldiçoada, Marcial ou de Estilo. O nome escrito aqui é refletido na pagina de Técnicas, explicada mais a frente.
 - **Origem:** A origem do personagem. Possui todas as origens oficiais tanto do livro do jogador quando do grimório.
 - **Especializações:** A classe do personagem. Escolha a especialização e preencha o campo ao lado para indicar o nível que o personagem possui em cada uma, sendo o máximo 20. Apenas preencha a segunda se o personagem possuir multiclasse. 
