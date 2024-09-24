@@ -51,8 +51,7 @@ A página principal onde ficam todas as ações e poderes de uma ameaça e onde 
 Ameaças e Invocações possuem seu próprio compendium com ações e características. Em versões anteriores da ficha, ações eram criadas de forma simplista mas que pecava bastante no quesito customização. A versão nova muda esse fator, trazendo dois tipos de ações para ameaças:
 
 #### Ataques
-![Pasted image 20240823234352](https://github.com/user-attachments/assets/d8e59997-4d67-4c5e-8c89-ac416640cd90)
-
+![image](https://github.com/user-attachments/assets/af9107a8-5ebf-4761-b6ad-93429a0c1c00)
 Ataques de ameaças agora são completamente customizáveis. Dentro do item de ataque existem campos onde você como mestre pode alterar para customizar e diferenciar ainda mais os ataques de cada ameaça.
 
 - **Categoria de Ataque**: Toda ameaça possui um ou mais tipos de ataque diferentes. A categoria do ataque especifica se o ataque em questão é Corpo a Corpo ou a Distância.
@@ -75,7 +74,7 @@ Eso:
   - **Dano Padrão e Dano Crítico:** Auto explicativos. Apenas escreva os dados de dano causados pela ameaça, que normalmente são dobrados em caso de crítico.  (ex: Dano padrão 2d12, Dano crítico 4d12) Caso a ameaça possua uma habilidade que altere a quantidade da dados em um crítico, mude de acordo.
   - **Descrição.** Uma breve descrição de como o ataque funciona.
 #### Ação de Controle
-![Pasted image 20240823234607](https://github.com/user-attachments/assets/a60d7230-48de-468a-91c4-94a9288d0191)
+![image](https://github.com/user-attachments/assets/d9964a4c-e63f-40f1-b519-6d5984b34ede)
 
 Ações de controle são ações que não se encaixam como um ataque comum. Geralmente, são ações que a criatura usa como segundo recurso, podendo causar dano em mais de um alvo ou aplicar diferentes condições, muitas vezes exigindo mais de uma ação por turno ou podendo ser usadas apenas um número de vezes por rodada ou por cena. Habilidades de Regeneração ou Expansões de Domínio são exemplos de ações de controle.
 
