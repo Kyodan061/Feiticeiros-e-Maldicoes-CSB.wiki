@@ -10,7 +10,7 @@ Esta será a aparência da ficha após atualizada:
 ![361082871-89d9ef4a-0c58-4ea2-bbdb-83c6f4cdefd6 1](https://github.com/user-attachments/assets/3f3a321e-3f65-4d64-816d-5596365f9f98)
 
 Campos com uma borda branca podem ser preenchidos com texto, outros apenas por números e alguns são campos de escolha. Cada página possui campos diferentes que podem ser preenchidos ou selecionados, explicados abaixo.
-### Página Fixa
+### Fixa
 Página que contém as informações básicas de toda a ficha, ficando sempre a mostra não importa a aba que está selecionada. Alguns campos são apenas de referência e puxados de outra aba.
 
 ![Pasted image 20240823215250](https://github.com/user-attachments/assets/68ec8930-203c-4d75-80cd-1b9ec3d4f743)
@@ -22,7 +22,7 @@ Página que contém as informações básicas de toda a ficha, ficando sempre a 
 **Patamar:** O patamar da ameaça, variando de Lacaio a Calamidade.
 **Tamanho:** O tamanho da ameaça, variando de Minúscula a Colossal
 
-### Página Principal
+### Principal
 ![Pasted image 20240823215352](https://github.com/user-attachments/assets/9fd65bcb-ae27-4b42-aa2d-5fdf9fff48a6)
 
 A página contendo os campos básicos da ameaça. Recursos atuais são ligados com os campos de recurso máximos, o que impede interação até que estes sejam preenchidos primeiro. Por exemplo, para interagir com os campos de vida atuais, você primeiro precisa preencher os campos de vida máximos.
@@ -34,7 +34,7 @@ A página contendo os campos básicos da ameaça. Recursos atuais são ligados c
 - **Ações e Ações Rápidas:** O número de ações e ações rápidas que a ameaça pode realizar dentro de combate. Caso ela não possua ações rápidas, deixe em branco.
 - **Classe de Armadura e Classe de Dificuldade:** a CA e a CD que a ameaça possui. Preencha apenas o campo "Natural" e utilize o "outros" caso ela utilize uma habilidade que aumente esses valores.
 
-### Página de Perícias
+### Perícias
 ![Pasted image 20240823215123](https://github.com/user-attachments/assets/79a4abbe-6de0-4fb8-b1a4-738316da345f)
 
 Possui todas as perícias do sistema, modificadas para funcionar de forma automatizada para ameaças. Todas as ameaças recém criadas com as pericias destreinadas (DT), enquanto os testes de resistência por padrão iniciam em fraco (FC).
@@ -43,7 +43,7 @@ Para indicar que a ameaça possui domínio em uma perícia, clique em um dos sel
 
 Testes de Resistência possuem três níveis: Fraca (FC), Média (MD) e Forte (FR), seguindo a regra do grimório. Assim como domínio, os campos são preenchidos automaticamente ao escolher um dos tipos de resistência.
 
-### Página de Habilidades
+### Habilidades
 ![Pasted image 20240823231951](https://github.com/user-attachments/assets/298c2005-b6cb-4ff4-8cc0-f52ff4ac6cb0)
 A página principal onde ficam todas as ações e poderes de uma ameaça e onde você como mestre vai passar a maior parte do tempo. Ao abrir a página, a aba de Aptidões estará escondida, sendo preciso clicar em "Expandir" para torná-la visíviel. Preencha cada campo de acordo com as aptidões que a criatura possui e caso não possua nenhuma, apenas deixe em branco
 
