@@ -19,8 +19,8 @@ Página que contém as informações básicas de toda a ficha, ficando sempre a 
 **Grau:** Grau da ameaça, indo de Quarto grau até grau Especial.
 **Técnica:** Técnica da ameaça, caso ela possua uma. (Exemplo: Chamas do Desastre)
 **ND:** A ND da criatura. Note que a nd é limitada pelo patamar da criatura, seguindo as regras do Grimório das Maldições
-**Patamar:** O patamar da ameaça, indo de Lacaio a Calamidade.
-**Tamanho:** O tamanho da ameaça, indo de Minúscula a Colossal
+**Patamar:** O patamar da ameaça, variando de Lacaio a Calamidade.
+**Tamanho:** O tamanho da ameaça, variando de Minúscula a Colossal
 
 ### Página Principal
 ![Pasted image 20240823215352](https://github.com/user-attachments/assets/9fd65bcb-ae27-4b42-aa2d-5fdf9fff48a6)
