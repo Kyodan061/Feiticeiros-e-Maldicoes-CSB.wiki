@@ -51,9 +51,7 @@ A página principal onde ficam todas as ações e poderes de uma ameaça e onde 
 Ameaças e Invocações possuem seu próprio compendium com ações e características. Em versões anteriores da ficha, ações eram criadas de forma simplista mas que pecava bastante no quesito customização. A versão nova muda esse fator, trazendo dois tipos de ações para ameaças:
 
 #### Ataques
-![image](https://github.com/user-attachments/assets/547fe133-b58c-4097-b300-09639a1ef2f1)
-
-Ataques de ameaças agora são completamente customizáveis. Dentro do item de ataque existem campos onde você como mestre pode alterar para customizar e diferenciar ainda mais os ataques de cada ameaça.
+![image](https://github.com/user-attachments/assets/547fe133-b58c-4097-b300-09639a1ef2f1)Ataques de ameaças agora são completamente customizáveis. Dentro do item de ataque existem campos onde você como mestre pode alterar para customizar e diferenciar ainda mais os ataques de cada ameaça.
 
 - **Categoria de Ataque**: Toda ameaça possui um ou mais tipos de ataque diferentes. A categoria do ataque especifica se o ataque em questão é Corpo a Corpo ou a Distância.
 - **Tipo de Dano**: Se refere ao tipo de dano causado pelo ataque da criatura. Uma ameaça baseada numa serpente pode ter dois ataques: uma mordida que causa dano venenoso e um ataque com sua cauda, que causa dano de impacto.
@@ -66,7 +64,6 @@ Ryu Ishigori:
 Eso:
  
 ![Pasted image 20240823235634](https://github.com/user-attachments/assets/a9dbb345-8253-4d34-a5b1-93aead09e726)
-
 
   - **Alcance**: O alcance máximo que a ameaça pode atingir com seu ataque. Um ataque corpo a corpo tipicamente tem um alcance de 1,5m enquanto ataques a distância podem variar bastante.
   - **Custo em PE**: A quantidade gasta caso o ataque precise de PEs para ser usado. 
