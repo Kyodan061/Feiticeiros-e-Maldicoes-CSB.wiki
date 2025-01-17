@@ -6,16 +6,16 @@ Fichas de ameaças e invocações possuem automatização baseadas na matemátic
 
 ## Conteúdo Atual do Módulo:
 * Fichas de Ameaças, Personagem e Invocações
-* Todos os equipamentos do livro básico 
+* Todos os equipamentos do livro básico e encliclopédia 
 * Templates básicos para a criação de Técnicas Amaldiçoadas, Marciais e de Estilo
 * Todas as Aptidões Amaldiçoadas, Habilidades de Especialização e Talentos
 * Todas as Ameaças da obra encontradas no Grimório de Maldições 
+* Todas as Ameaças Originais do Grimório das Maldições
 * Todas as Técnicas encontradas na Enciclopédia Amaldiçoada
 
 ## Conteúdo Futuro
 * Aventuras e Missões prontas
 * Técnicas originais
-* Ameaças Originais do Grimório das Maldições
 * Ameaças Originais
 
 Todo o conteúdo da comunidade será creditado aos seus devidos criadores.
